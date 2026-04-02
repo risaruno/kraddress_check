@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@keyframes gradient-shift {
+  0%   { background-position: 0%   50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0%   50%; }
+}
+
+.btn-ai-gradient {
+  background: linear-gradient(90deg, #7c3aed, #ec4899, #6366f1, #7c3aed);
+  background-size: 300%;
+  animation: gradient-shift 3s ease infinite;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 0.75rem;
+  transition: opacity 0.2s;
+}
+
+.btn-ai-gradient:hover {
+  opacity: 0.9;
+}
+
+.btn-ai-gradient:disabled {
+  background: #e2e8f0;
+  animation: none;
+  color: #94a3b8;
+}
